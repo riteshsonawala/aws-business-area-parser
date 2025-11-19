@@ -1,0 +1,63 @@
+{
+  "business_areas": [
+    {
+      "name": "Engineering",
+      "description": "Software Engineering and Development",
+      "aws_accounts": [
+        {
+          "account_id": "123456789012",
+          "account_name": "eng-production",
+          "environment": "production"
+        },
+        {
+          "account_id": "123456789013",
+          "account_name": "eng-staging",
+          "environment": "staging"
+        },
+        {
+          "account_id": "123456789014",
+          "account_name": "eng-development",
+          "environment": "development"
+        }
+      ],
+      "email_distributions": [
+        "engineering-leads@company.com",
+        "eng-finance@company.com"
+      ]
+    },
+    {
+      "name": "Data & Analytics",
+      "description": "Data Platform and Analytics",
+      "aws_accounts": [
+        {
+          "account_id": "234567890123",
+          "account_name": "data-production",
+          "environment": "production"
+        },
+        {
+          "account_id": "234567890124",
+          "account_name": "data-dev",
+          "environment": "development"
+        }
+      ],
+      "email_distributions": [
+        "data-team@company.com",
+        "data-finance@company.com"
+      ]
+    },
+    {
+      "name": "Marketing",
+      "description": "Marketing and Customer Engagement",
+      "aws_accounts": [
+        {
+          "account_id": "345678901234",
+          "account_name": "marketing-production",
+          "environment": "production"
+        }
+      ],
+      "email_distributions": [
+        "marketing-ops@company.com"
+      ]
+    }
+  ]
+}
